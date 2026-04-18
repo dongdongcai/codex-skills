@@ -1,0 +1,4 @@
+interface:
+  display_name: "Japanese Anki"
+  short_description: "Turn Japanese sentences into Anki cards."
+  default_prompt: "Use $japanese-anki to turn a Japanese sentence into two Anki cards."
