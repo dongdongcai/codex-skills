@@ -70,6 +70,7 @@ Recommended flow:
 2. Run:
    `python3 /Users/dongdong/.codex/skills/japanese-anki/scripts/add_anki_notes.py /tmp/<payload>.json`
 3. Report success or any error returned by the script.
+4. Delete the temporary JSON payload from `/tmp` after the script returns.
 
 ## Configuration
 
@@ -91,3 +92,5 @@ If Anki is not open or AnkiConnect is unavailable, explain that clearly and do n
 If the note type is missing or incompatible with `Front` and `Back`, tell the user to switch to `Basic` or provide a compatible note type.
 
 If the deck is missing, the helper script will try to create it first.
+
+Always clean up the temporary payload file after execution, even if note creation fails.
